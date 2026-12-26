@@ -1,0 +1,7 @@
+{
+ "_about": "StormZone live data settings. spc_since / usgs_since / nhc_years = the first dates and years NOT already built into the app's data pack. When a new app data pack ships, move these forward.",
+ "spc_since": "2026-01-01",
+ "flood_since": "2026-09-01",
+ "usgs_since": "2026-12-27",
+ "nhc_years": [2026]
+}
