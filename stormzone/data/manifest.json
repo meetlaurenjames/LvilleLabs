@@ -1,0 +1,81 @@
+{
+ "format": "stormzone-manifest-1",
+ "generated": "2026-12-26T22:18Z",
+ "note": "PRELIMINARY reports newer than the app's built-in records. Not quality-controlled; NOAA replaces them with official data months later.",
+ "base": "https://lvillelabs.com/stormzone/data/recent/",
+ "since": {
+  "spc": "2026-01-01",
+  "flood": "2026-09-01",
+  "usgs": "2026-12-27",
+  "nhc_years": [
+   2026
+  ]
+ },
+ "through": {
+  "spc": "2026-12-26",
+  "usgs": "2026-12-26",
+  "nhc": "2026-12-26"
+ },
+ "counts": {
+  "tor": 1858,
+  "hail": 11579,
+  "wind": 38324,
+  "flood": 3405,
+  "eq": 0,
+  "trop": 1284
+ },
+ "files": {
+  "m-2026-01.json": {
+   "sha256": "b46d47840a0f97720802321f6e15410be049e5e24fe827df0a69681b7f2d161b",
+   "bytes": 8912
+  },
+  "m-2026-02.json": {
+   "sha256": "c74b6017b94570d8e822bda50b0ed55bb9fa53581318fba8dd4a4eb61dd2712a",
+   "bytes": 20176
+  },
+  "m-2026-03.json": {
+   "sha256": "385d24bb1892762c45db3ea1e4bfdafd81ce181ed145714bdb92cd9304156ea0",
+   "bytes": 118119
+  },
+  "m-2026-04.json": {
+   "sha256": "886f982e0cc0aba3fb194b07e3e7d192e15487a9a395a546de3bccab662019e7",
+   "bytes": 164001
+  },
+  "m-2026-05.json": {
+   "sha256": "d4c9f70cb117450d37e07c8d47a4299a9ddeffd991f59e7cdb8ef1373a19475a",
+   "bytes": 127510
+  },
+  "m-2026-06.json": {
+   "sha256": "8f0a39c70c7f94a8068a9538e5d6ad0e0128b56ffc8d9dd7a779359cc54a7f81",
+   "bytes": 282010
+  },
+  "m-2026-07.json": {
+   "sha256": "867ff66b32db99c1846212bb444ec3f75dffe48ae7aa3b95d54e80c790bb5a08",
+   "bytes": 240578
+  },
+  "m-2026-08.json": {
+   "sha256": "0d4cf17b568e7ed9ac42612f3ab1dd4432fb298421cb6ae6f55465fa3f21604c",
+   "bytes": 228456
+  },
+  "m-2026-09.json": {
+   "sha256": "9de77e4b82d53b8293317888e6d6a5380016cab59250f11868207d61b0f75ad4",
+   "bytes": 135256
+  },
+  "m-2026-10.json": {
+   "sha256": "f55129bdd074ae5f488bd0e0be2a2d3eeb819f2b85b0c6f6c66db0fe310a65b7",
+   "bytes": 34588
+  },
+  "m-2026-11.json": {
+   "sha256": "6da82b366d6f106b4224f3f1811e59aa826f8364c63e7ec04942ae88508654f3",
+   "bytes": 25375
+  },
+  "m-2026-12.json": {
+   "sha256": "addb213012d5cbf740aa637f266c6853a3cecf831fe4535bc14f3cc81d727eef",
+   "bytes": 39825
+  },
+  "trop-2026.json": {
+   "sha256": "5d4d40257449b1110e7eabfc34730392368845a37c5681bf5f7abcc307eb5c02",
+   "bytes": 86869
+  }
+ }
+}
