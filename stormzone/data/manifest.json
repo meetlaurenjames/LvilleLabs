@@ -1,6 +1,6 @@
 {
  "format": "stormzone-manifest-1",
- "generated": "2026-12-30T23:44Z",
+ "generated": "2026-12-31T20:38Z",
  "note": "PRELIMINARY reports newer than the app's built-in records. Not quality-controlled; NOAA replaces them with official data months later.",
  "base": "https://lvillelabs.com/stormzone/data/recent/",
  "since": {
@@ -12,16 +12,16 @@
   ]
  },
  "through": {
-  "spc": "2026-12-30",
-  "usgs": "2026-12-30",
-  "nhc": "2026-12-30"
+  "spc": "2026-12-31",
+  "usgs": "2026-12-31",
+  "nhc": "2026-12-31"
  },
  "counts": {
   "tor": 1862,
-  "hail": 11597,
+  "hail": 11602,
   "wind": 38351,
-  "flood": 3727,
-  "eq": 43,
+  "flood": 3782,
+  "eq": 53,
   "trop": 1284
  },
  "files": {
@@ -70,11 +70,11 @@
    "bytes": 25375
   },
   "m-2026-12.json": {
-   "sha256": "ec9d673c0efae1fc63ffe8ea8e810eea06408e3b5a02df8b17c160ca16bf9722",
-   "bytes": 50507
+   "sha256": "b7b145ec0eb7985ca94eb1acf60866e89a551ad9c04ddf8482bc19f6c545b55d",
+   "bytes": 52339
   },
   "trop-2026.json": {
-   "sha256": "cef1980c7ea06a9dd5ea26a97352ad757122f985267d3ca68e34c706c6fb31dd",
+   "sha256": "07838a7bf845d95b5362525a07ed445251f80074e17f77ca73228026402403af",
    "bytes": 86869
   }
  }
